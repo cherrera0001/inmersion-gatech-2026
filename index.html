@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inmersión Georgia Tech · 7–11 diciembre 2026</title>
+<meta name="description" content="Programa y guía en español de la inmersión UdeC en Georgia Tech, 7 al 11 de diciembre de 2026.">
+<style>
+  :root {
+    --navy: #003057;
+    --navy-2: #0a4068;
+    --gold: #b3a369;
+    --ink: #1b2430;
+    --muted: #5c6770;
+    --paper: #f3f0e8;
+    --card: #ffffff;
+    --line: #e4ddd0;
+    --miet: #0f4c81;
+    --datos: #0f6b4c;
+    --ambos: #6b4e16;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.5;
+  }
+  a { color: var(--navy-2); }
+  header.top {
+    background: var(--navy);
+    color: #fff;
+    padding: 1.25rem 1rem 1rem;
+  }
+  header.top h1 {
+    margin: 0 0 .25rem;
+    font-size: 1.45rem;
+    font-weight: 650;
+    letter-spacing: -0.02em;
+  }
+  header.top p { margin: .15rem 0; color: #d7e2ea; font-size: .95rem; }
+  nav.dias {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    gap: .4rem;
+    overflow-x: auto;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+    padding: .55rem .75rem;
+  }
+  nav.dias a {
+    flex: 0 0 auto;
+    text-decoration: none;
+    color: var(--navy);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: .35rem .7rem;
+    font-size: .88rem;
+    background: #fff;
+  }
+  nav.dias a.ya { color: var(--muted); }
+  main { max-width: 42rem; margin: 0 auto; padding: 1rem .9rem 3rem; }
+  section { margin: 0 0 1.1rem; }
+  h2 {
+    font-size: 1.2rem;
+    margin: 1.2rem 0 .5rem;
+    color: var(--navy);
+  }
+  h3 { font-size: 1rem; margin: .9rem 0 .35rem; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: .9rem 1rem;
+  }
+  .ahora {
+    border-color: var(--gold);
+    border-width: 2px;
+    background: #fffdf6;
+  }
+  .ahora strong.hora { color: var(--navy); }
+  ol.pasos { margin: .4rem 0 0; padding-left: 1.2rem; }
+  ol.pasos li { margin: .45rem 0; }
+  .en {
+    display: block;
+    margin-top: .15rem;
+    color: var(--muted);
+    font-size: .92rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: .55rem .65rem;
+    border-bottom: 1px solid var(--line);
+    font-size: .95rem;
+  }
+  th { background: #f7f4ee; color: var(--navy); font-weight: 650; }
+  tr:last-child td { border-bottom: 0; }
+  .tag {
+    display: inline-block;
+    font-size: .75rem;
+    font-weight: 650;
+    letter-spacing: .02em;
+    border-radius: 999px;
+    padding: .1rem .45rem;
+    margin-bottom: .2rem;
+  }
+  .miet { background: #e7f0f8; color: var(--miet); }
+  .datos { background: #e5f4ee; color: var(--datos); }
+  .ambos { background: #f6f0e2; color: var(--ambos); }
+  .pasado { color: var(--muted); }
+  details {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: .7rem .9rem;
+    margin: .6rem 0;
+  }
+  summary { cursor: pointer; font-weight: 650; color: var(--navy); }
+  ul { margin: .35rem 0; padding-left: 1.15rem; }
+  li { margin: .25rem 0; }
+  .nota { color: var(--muted); font-size: .9rem; }
+  footer {
+    color: var(--muted);
+    font-size: .85rem;
+    margin-top: 1.5rem;
+  }
+  @media (max-width: 640px) {
+    table, thead, tbody, tr, th, td { display: block; }
+    thead { display: none; }
+    tr { border-bottom: 1px solid var(--line); padding: .35rem 0; }
+    tr:last-child { border-bottom: 0; }
+    td { border: 0; padding: .15rem .75rem; }
+    td[data-l]::before {
+      content: attr(data-l);
+      display: block;
+      font-size: .72rem;
+      font-weight: 650;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Inmersión Georgia Tech</h1>
+  <p>UdeC · MIET y Magíster en Ciencia de Datos para la Innovación</p>
+  <p>7 al 11 de diciembre de 2026 · Centergy One, 75 Fifth Street NW, Atlanta</p>
+  <p>Curso EDEV-8003P-C02</p>
+</header>
+<nav class="dias" aria-label="Días">
+  <a href="#ahora">Esta noche</a>
+  <a href="#mie">Mié 9</a>
+  <a href="#jue">Jue 10</a>
+  <a href="#vie">Vie 11</a>
+  <a href="#practico">Práctico</a>
+  <a class="ya" href="#pasados">Lun–Mar</a>
+</nav>
+<main>
+  <section id="ahora" class="card ahora">
+    <h2 style="margin-top:0">La clase que sigue es el miércoles 9 a las 8:30</h2>
+    <p>El martes ya terminó. Llega a Centergy a las <strong class="hora">8:00</strong> (desayuno). A las 8:15 es solo el repaso. A las <strong class="hora">8:30</strong> el equipo presenta el descubrimiento de clientes del martes por la tarde. No es el pitch final: ese es el viernes.</p>
+    <p>Cuatro frases. Primero en español, debajo el inglés corto para decirlas:</p>
+    <ol class="pasos">
+      <li>El cliente: cargo, tipo de organización, quién paga y quién usa.
+        <span class="en">Our customer is a [role] at a [type of organization]. [Who] pays. [Who] uses it.</span>
+      </li>
+      <li>El problema, con un número: cuánto gastan hoy o cuánto pierden. Si el número es un supuesto, dilo.
+        <span class="en">They spend / lose about [$X] because [problem]. This number is an assumption. / We heard this in an interview.</span>
+      </li>
+      <li>Qué se comprobó el martes y qué sigue abierto.
+        <span class="en">On Tuesday we verified [X]. We still do not know [Y].</span>
+      </li>
+      <li>El paso siguiente.
+        <span class="en">Our next step is [Z].</span>
+      </li>
+    </ol>
+    <p>Una persona habla. El resto escucha y anota la pregunta que les hagan. En Estados Unidos se llega 5 a 10 minutos antes, el saludo es breve y después va el punto.</p>
+  </section>
+
+  <section id="mie">
+    <h2>Miércoles 9 de diciembre</h2>
+    <p class="nota">Horario de Atlanta. Fuente: agenda del paquete de bienvenida de la semana. La lámina del 2 de noviembre ya avisaba que la agenda puede cambiar; si algo no coincide, manda este horario.</p>
+    <table>
+      <thead><tr><th>Hora</th><th>Qué</th><th>Dónde / con quién</th></tr></thead>
+      <tbody>
+        <tr>
+          <td data-l="Hora">8:00–8:15</td>
+          <td data-l="Qué">Desayuno liviano</td>
+          <td data-l="Dónde">Centergy, 75 Fifth Street NW</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">8:15–8:30</td>
+          <td data-l="Qué">Bienvenida, repaso y agenda del día</td>
+          <td data-l="Dónde">Vivi Montenegro, Brandy Nagel, Xinying Lin</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">8:30–9:15</td>
+          <td data-l="Qué"><span class="tag ambos">Los dos</span><br>Habilidades de presentación y presentaciones de equipo</td>
+          <td data-l="Dónde">Brandy Nagel y Vivi Montenegro. Este es el bloque para preparar.</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">9:15–9:45</td>
+          <td data-l="Qué">Liderazgo en startups</td>
+          <td data-l="Dónde">Alex Rhodeen. Se escucha.</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">9:45–9:55</td>
+          <td data-l="Qué">Pausa</td>
+          <td data-l="Dónde"></td>
+        </tr>
+        <tr>
+          <td data-l="Hora">9:55–12:00</td>
+          <td data-l="Qué">Tour AMBASSADOR, con parada en el edificio Chris Klaus</td>
+          <td data-l="Dónde">Campus. Zapatos cerrados y cómodos.</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">12:00–13:30</td>
+          <td data-l="Qué">Almuerzo</td>
+          <td data-l="Dónde">Georgia Tech Hotel, 800 Spring St NW</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">13:30–15:30</td>
+          <td data-l="Qué"><span class="tag miet">MIET</span><br>Buenas prácticas de gestión de la innovación</td>
+          <td data-l="Dónde">Andy Helm (GaMEP), de vuelta en Centergy</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">13:30–14:30</td>
+          <td data-l="Qué"><span class="tag datos">Ciencia de Datos</span><br>Industria 4.0</td>
+          <td data-l="Dónde">Andrew Krejci (GaMEP). Después hay que moverse a CODA.</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">14:30–15:30</td>
+          <td data-l="Qué"><span class="tag datos">Ciencia de Datos</span><br>Tour del AI Institute for Advances in Optimization</td>
+          <td data-l="Dónde">CODA, 756 West Peachtree Street NW. Luego volver a Centergy.</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">15:30–17:00</td>
+          <td data-l="Qué"><span class="tag ambos">Los dos</span><br>Trabajo de equipo en descubrimiento de clientes</td>
+          <td data-l="Dónde">Brandy Nagel, Centergy</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Tu track no está marcado en los archivos. Si no sabes si vas por MIET o por Ciencia de Datos, pregunta a Vivi o a Brandy en el desayuno: la tarde se separa a las 13:30.</p>
+    <p>El miércoles se espera lluvia. Después de las 17:00 el programa termina. Hay un partido de básquetbol de Georgia Tech contra Citadel en el McCamish Pavilion (965 Fowler St NW); la planilla lo marca gratis y con reserva, sin hora.</p>
+  </section>
+
+  <section id="jue">
+    <h2>Jueves 10 de diciembre</h2>
+    <p>La mañana se separa. A las 10:00 los dos programas se juntan en el Invention Studio.</p>
+    <table>
+      <thead><tr><th>Hora</th><th>Qué</th><th>Dónde / con quién</th></tr></thead>
+      <tbody>
+        <tr>
+          <td data-l="Hora">8:15–9:15</td>
+          <td data-l="Qué"><span class="tag miet">MIET</span><br>Encuentro en el Georgia Tech Manufacturing Institute</td>
+          <td data-l="Dónde">555 14th St NW</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">8:20</td>
+          <td data-l="Qué"><span class="tag datos">Ciencia de Datos</span><br>Encuentro en Centergy y traslado</td>
+          <td data-l="Dónde">75 Fifth Street NW. De 8:30 a 9:00, camino a Rogues Gallery.</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">9:00–9:50</td>
+          <td data-l="Qué"><span class="tag datos">Ciencia de Datos</span><br>Tour Rogues Gallery</td>
+          <td data-l="Dónde">801 Atlantic Dr NW, afuera del College of Computing</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">10:00–12:00</td>
+          <td data-l="Qué"><span class="tag ambos">Los dos</span><br>Prototipado para la innovación</td>
+          <td data-l="Dónde">Amit Jariwala, Invention Studio, 801 Ferst Dr</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">12:00–13:30</td>
+          <td data-l="Qué">Almuerzo</td>
+          <td data-l="Dónde">Georgia Tech Hotel, 800 Spring St NW</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">13:30–13:45</td>
+          <td data-l="Qué">Traslado a Centergy</td>
+          <td data-l="Dónde">75 Fifth Street NW</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">13:45–14:30</td>
+          <td data-l="Qué"><span class="tag ambos">Los dos</span><br>Presentaciones de equipo</td>
+          <td data-l="Dónde">Brandy Nagel y Vivi Montenegro</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">14:30–15:45</td>
+          <td data-l="Qué"><span class="tag ambos">Los dos</span><br>Actividad de pensamiento de diseño (Orange Juice)</td>
+          <td data-l="Dónde">Brandy Nagel</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">16:00–17:00</td>
+          <td data-l="Qué"><span class="tag miet">MIET</span> Tour de Tech Square, con Brandy.<br><span class="tag datos">Ciencia de Datos</span> Tour del Institute for Matter and Systems</td>
+          <td data-l="Dónde">Datos: Marcus Nanotechnology, 345 Ferst Drive NW</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="nota">La planilla de eventos sueltos no marca nada el jueves.</p>
+  </section>
+
+  <section id="vie">
+    <h2>Viernes 11 de diciembre</h2>
+    <p>Este día es el pitch. El panel es de 11:10 a 12:00. Antes hay una hora de preparación con Brandy, Alfredo y Vivi.</p>
+    <table>
+      <thead><tr><th>Hora</th><th>Qué</th><th>Dónde / con quién</th></tr></thead>
+      <tbody>
+        <tr>
+          <td data-l="Hora">8:00–8:15</td>
+          <td data-l="Qué">Desayuno liviano</td>
+          <td data-l="Dónde">Centergy</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">8:15–8:30</td>
+          <td data-l="Qué">Bienvenida, repaso y agenda</td>
+          <td data-l="Dónde">Vivi Montenegro y Brandy Nagel</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">8:30–9:15</td>
+          <td data-l="Qué">El arte del pitch</td>
+          <td data-l="Dónde">Brandy Nagel</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">9:15–10:30</td>
+          <td data-l="Qué">Posicionar la startup para una adquisición, y pitch a clientes e inversionistas</td>
+          <td data-l="Dónde">Alfredo Nárez</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">10:30–11:00</td>
+          <td data-l="Qué">Preparación final y coaching</td>
+          <td data-l="Dónde">Brandy, Alfredo y Vivi</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">11:00–11:10</td>
+          <td data-l="Qué">Pausa</td>
+          <td data-l="Dónde"></td>
+        </tr>
+        <tr>
+          <td data-l="Hora">11:10–12:00</td>
+          <td data-l="Qué"><span class="tag ambos">Los dos</span><br>Presentación final ante el panel</td>
+          <td data-l="Dónde">Brandy Nagel, Alfredo Nárez, Vivi Montenegro</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">12:00–12:30</td>
+          <td data-l="Qué">Retroalimentación, aprendizajes y encuesta del programa</td>
+          <td data-l="Dónde">Equipo EI2</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">12:30–12:45</td>
+          <td data-l="Qué">Foto de grupo</td>
+          <td data-l="Dónde">Vivi y Brandy</td>
+        </tr>
+        <tr>
+          <td data-l="Hora">12:45–14:15</td>
+          <td data-l="Qué">Almuerzo de cierre. Ahí termina el programa.</td>
+          <td data-l="Dónde">Georgia Tech Hotel, 800 Spring St NW</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>El viernes hay chubascos en el pronóstico. Tres eventos de la ciudad chocan con el almuerzo de cierre, así que no cuentan como parte del programa: ATDC Feedback Fridays a las 12:00 (ATDC, 2.º piso, el mismo edificio), Coffee with a CEO a las 12:00 (504 Fair Street SW) y Pitch Practice a las 13:00 (Atlanta Tech Village, Buckhead).</p>
+  </section>
+
+  <section id="preparar">
+    <h2>Qué traer del trabajo de la semana</h2>
+    <div class="card">
+      <p>El pre-trabajo del 2 de noviembre sigue sirviendo, aunque la presentación del 10 de noviembre ya pasó:</p>
+      <ul>
+        <li>Equipo de 3 o 4. En el viaje van 14 estudiantes, unos 4 equipos. Coordinador en Chile: Matías.</li>
+        <li>Business Model Canvas, con el lado derecho en inglés.</li>
+        <li>Lista de 5 a 10 personas para entrevistar.</li>
+        <li>El proyecto va ligado a un Objetivo de Desarrollo Sostenible, como startup o como intraemprendimiento.</li>
+        <li>Cada día se reportan los hallazgos de descubrimiento de clientes.</li>
+        <li>Entregables del viaje: entrevistas, registro de descubrimiento, BMC y presentaciones de lo aprendido.</li>
+      </ul>
+      <p>Del taller de Nakia (martes, financiamiento), si el equipo llenó la hoja, la frase que sirve el miércoles es esta: para [cliente] que gasta o pierde [$X], nuestra [solución] entrega [$Y] comparado con [seguir como están].</p>
+    </div>
+  </section>
+
+  <section id="practico">
+    <h2>Para moverse y vestirse</h2>
+    <div class="card">
+      <ul>
+        <li>Vestimenta: business casual. Capas, porque adentro y afuera no está la misma temperatura. Zapatos cómodos y cerrados.</li>
+        <li>Máximas 13–18 °C, mínimas 4–9 °C. Lluvia prevista el 7 y el 9; chubascos el 11.</li>
+        <li>El campus no permite fumar ni tabaco. No hay zona habilitada.</li>
+        <li>Llegar 5 a 10 minutos antes. Las reuniones empiezan y terminan a la hora.</li>
+        <li>Tarjetas de presentación: sirven en papel y en digital. Lleva un documento de identidad.</li>
+        <li>Desde el aeropuerto: el shuttle gratis del nivel de llegadas de la terminal internacional lleva a la terminal doméstica. MARTA está entre los reclamos de equipaje norte y sur. Un viaje cuesta 2,50 dólares más 1 dólar del boleto. Uber o Lyft, desde unos 35 dólares.</li>
+        <li>Emergencia: 911. Policía de Georgia Tech: 404-894-2500.</li>
+      </ul>
+      <h3>Contactos del programa</h3>
+      <ul>
+        <li>Viviana Montenegro — <a href="mailto:viviana.montenegro@innovate.gatech.edu">viviana.montenegro@innovate.gatech.edu</a></li>
+        <li>Brandy Nagel — <a href="mailto:brandy.nagel@innovate.gatech.edu">brandy.nagel@innovate.gatech.edu</a></li>
+        <li>Xinying Lin — <a href="mailto:xinying.lin@innovate.gatech.edu">xinying.lin@innovate.gatech.edu</a></li>
+      </ul>
+    </div>
+
+    <details>
+      <summary>Dónde comer, a pasos de Centergy</summary>
+      <p>Barato, en la misma cuadra o en CODA: Subway y Gyro Bros (1–10 dólares). Waffle House, Ray's New York Pizza, Boho Taco, Zoe Tacos, Moe's, Tin Drum, Sankranti, Asian Fusion, Fry &amp; Fork, Poke Burri, Aviva by Kameel y Humble Mumble, casi todos 10–20 dólares.</p>
+      <p>Mesa: Tech Square Tavern en el hotel (20–30), Momonoki y Nova II (20–30). Cena más cara: Nagomiya y Park 27 (30–50).</p>
+      <p>A unos 10 minutos en auto, El Viñedo Local tiene empanadas, ceviche y sándwiches sudamericanos.</p>
+    </details>
+  </section>
+
+  <section id="pasados">
+    <h2>Lunes 7 y martes 8, ya pasaron</h2>
+    <details>
+      <summary>Lunes 7</summary>
+      <table>
+        <thead><tr><th>Hora</th><th>Qué</th><th>Dónde</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Hora">8:00–8:15</td><td data-l="Qué">Desayuno</td><td data-l="Dónde">Centergy</td></tr>
+          <tr><td data-l="Hora">8:15–8:30</td><td data-l="Qué">Bienvenida</td><td data-l="Dónde">Vivi Montenegro</td></tr>
+          <tr><td data-l="Hora">8:30–9:00</td><td data-l="Qué">Actividad Half Baked</td><td data-l="Dónde">Brandy Nagel</td></tr>
+          <tr><td data-l="Hora">9:00–10:00</td><td data-l="Qué">Business Model Canvas</td><td data-l="Dónde">Brandy Nagel</td></tr>
+          <tr><td data-l="Hora">10:00–10:30</td><td data-l="Qué">Presentación de equipo</td><td data-l="Dónde">Brandy Nagel</td></tr>
+          <tr><td data-l="Hora">10:50–11:50</td><td data-l="Qué">Descubrimiento de clientes</td><td data-l="Dónde">Alfredo Nárez</td></tr>
+          <tr><td data-l="Hora">11:50–12:00</td><td data-l="Qué">Foto de grupo</td><td data-l="Dónde"></td></tr>
+          <tr><td data-l="Hora">12:15–13:30</td><td data-l="Qué">Almuerzo</td><td data-l="Dónde">Hotel, 800 Spring St NW</td></tr>
+          <tr><td data-l="Hora">13:45–14:30</td><td data-l="Qué">Errores comunes de las startups</td><td data-l="Dónde">Alfredo Nárez</td></tr>
+          <tr><td data-l="Hora">14:40–15:30</td><td data-l="Qué">El futuro de la IA</td><td data-l="Dónde">Alfredo Nárez</td></tr>
+          <tr><td data-l="Hora">16:00–18:00</td><td data-l="Qué">Capstone Design Expo</td><td data-l="Dónde">McCamish Pavilion, 965 Fowler St NW</td></tr>
+        </tbody>
+      </table>
+    </details>
+    <details>
+      <summary>Martes 8</summary>
+      <table>
+        <thead><tr><th>Hora</th><th>Qué</th><th>Dónde</th></tr></thead>
+        <tbody>
+          <tr><td data-l="Hora">8:00–8:15</td><td data-l="Qué">Desayuno</td><td data-l="Dónde">Centergy</td></tr>
+          <tr><td data-l="Hora">8:15–8:30</td><td data-l="Qué">Repaso</td><td data-l="Dónde">Vivi, Brandy, Xinying</td></tr>
+          <tr><td data-l="Hora">8:30–9:10</td><td data-l="Qué">Presentaciones de equipo</td><td data-l="Dónde">Brandy y Vivi</td></tr>
+          <tr><td data-l="Hora">9:15–10:00</td><td data-l="Qué">Panel de fundadores</td><td data-l="Dónde">Alex Rhodeen</td></tr>
+          <tr><td data-l="Hora">10:15–12:15</td><td data-l="Qué">Inversión: 10 pasos para evaluar un venture</td><td data-l="Dónde">Nakia Melecio, VentureLab</td></tr>
+          <tr><td data-l="Hora">12:15–13:30</td><td data-l="Qué">Almuerzo</td><td data-l="Dónde">Hotel</td></tr>
+          <tr><td data-l="Hora">13:45–14:30</td><td data-l="Qué">Conocer al cliente</td><td data-l="Dónde">Alfredo Nárez</td></tr>
+          <tr><td data-l="Hora">14:30–15:30</td><td data-l="Qué">Trabajo de equipo en descubrimiento de clientes</td><td data-l="Dónde">Alfredo Nárez. Esto es lo que se presenta el miércoles a las 8:30.</td></tr>
+          <tr><td data-l="Hora">16:00–17:00</td><td data-l="Qué"><span class="tag miet">MIET</span> Tour Invention Studio, 801 Ferst Dr.<br><span class="tag datos">Ciencia de Datos</span> Tour Kendeda, 422 Ferst Dr NW</td><td data-l="Dónde"></td></tr>
+        </tbody>
+      </table>
+    </details>
+  </section>
+
+  <footer>
+    <p>Horarios tomados de la agenda del paquete de bienvenida (Innovation Ecosystem Immersion Week, 7–11 diciembre 2026). La ropa, el clima y los contactos salen de la orientación del 30 de noviembre y de la lámina del 2 de noviembre. El glosario español–inglés del portal todavía no está en esta página.</p>
+    <p>Página armada el 8 de diciembre de 2026 para leerla en el celular. No incluye el enlace del grupo de WhatsApp.</p>
+  </footer>
+</main>
+</body>
+</html>
